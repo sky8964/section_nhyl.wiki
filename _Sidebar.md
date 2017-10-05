@@ -16,7 +16,7 @@
 辛灏年与黃花崗雜誌(筹建)[]()  
 郭文贵  
 &emsp;:pray:[文贵之推(测试)](https://github.com/sky8964/home/wiki/%E6%96%87%E8%B4%B5%E4%B9%8B%E6%8E%A8)  
-&emsp;[:fist:郭文贵视频与音频下载区](https://github.com/sky8964/home/wiki/%E9%83%AD%E6%96%87%E8%B4%B5%E8%A7%86%E9%A2%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8C%BA)  
+&emsp;[:fist:郭文贵视频与音频](https://github.com/sky8964/home/wiki/%E9%83%AD%E6%96%87%E8%B4%B5%E8%A7%86%E9%A2%91%E4%B8%8E%E9%9F%B3%E9%A2%91%E4%B8%8B%E8%BD%BD%E5%8C%BA)  
 :dancer:民主女神之推(筹建)[]()  
 [暗黑医疗](https://github.com/sky8964/section_nhyl/wiki/%E6%9A%97%E9%BB%91%E5%8C%BB%E7%96%97 "揭露曝光大陆谋财害命欺诈医疗各种罪恶案例")  
 
